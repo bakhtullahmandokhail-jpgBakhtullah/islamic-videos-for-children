@@ -1,1 +1,18 @@
 
+name: islamic_videos_for_children
+description: Islamic educational videos and quiz app for children.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.2.0
+
+flutter:
+  uses-material-design: true
